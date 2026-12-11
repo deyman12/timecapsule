@@ -1,0 +1,2 @@
+[console_scripts]
+timecapsule = timecapsule.cli:main
