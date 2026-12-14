@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "timecapsule"
+name = "rsw-timecapsule"
 version = "1.0.0"
 description = "Encrypt a message to the future with an RSW timelock puzzle. No trusted party. Standard library only."
 readme = "README.md"
